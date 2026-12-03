@@ -1,0 +1,1 @@
+export const dealConfig={key:"deals",prefix:"D",title:"deals",add:"addDeal",search:"searchDeals",fields:["title","customerId","amount","status","startDate","endDate","owner"],columns:["title","customerId","amount","status","endDate"],statuses:["new","negotiation","pending","won","lost"]};

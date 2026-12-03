@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101E35">
+  <meta name="description" content="CRM PRO - Customer Relationship Management">
+  <title>CRM PRO</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;600;700;800&family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/themes.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><div class="brand-mark"><i class="fa-solid fa-chart-simple"></i></div><span>CRM <b>PRO</b></span><button class="icon-btn sidebar-close" data-action="sidebar-close" aria-label="Close"><i class="fa-solid fa-xmark"></i></button></div>
+      <div class="workspace"><div class="workspace-avatar">S</div><div><strong data-i18n="workspace">Sales Workspace</strong><small data-i18n="workspaceSub">Professional plan</small></div><i class="fa-solid fa-chevron-down"></i></div>
+      <nav class="nav-menu" id="navMenu">
+        <p class="nav-caption" data-i18n="menu">MENU</p>
+        <button class="nav-link active" data-page="dashboard"><i class="fa-solid fa-grid-2"></i><span data-i18n="dashboard">Dashboard</span></button>
+        <button class="nav-link" data-page="customers"><i class="fa-solid fa-users"></i><span data-i18n="customers">Customers</span><span class="nav-count" id="customerCount">0</span></button>
+        <button class="nav-link" data-page="deals"><i class="fa-solid fa-handshake"></i><span data-i18n="deals">Deals</span></button>
+        <button class="nav-link" data-page="tasks"><i class="fa-solid fa-list-check"></i><span data-i18n="tasks">Tasks</span></button>
+        <button class="nav-link" data-page="activities"><i class="fa-solid fa-clock-rotate-left"></i><span data-i18n="activities">Activities</span></button>
+        <button class="nav-link" data-page="products"><i class="fa-solid fa-box-open"></i><span data-i18n="products">Products</span></button>
+        <p class="nav-caption nav-caption-spaced" data-i18n="workspaceGroup">WORKSPACE</p>
+        <button class="nav-link" data-page="reports"><i class="fa-solid fa-chart-pie"></i><span data-i18n="reports">Reports</span></button>
+        <button class="nav-link" data-page="settings"><i class="fa-solid fa-gear"></i><span data-i18n="settings">Settings</span></button>
+      </nav>
+      <div class="sidebar-bottom"><div class="help-card"><div class="help-icon"><i class="fa-regular fa-circle-question"></i></div><strong data-i18n="needHelp">Need help?</strong><p data-i18n="helpText">Visit our help center for guides and tips.</p><button data-action="help" class="help-link"><span data-i18n="helpCenter">Help center</span><i class="fa-solid fa-arrow-up-left-from-circle"></i></button></div><div class="sidebar-user"><div class="user-avatar">SJ</div><div class="user-meta"><strong data-profile-name>Sarah Johnson</strong><small data-profile-role>Administrator</small></div><button class="icon-btn" data-profile-link><i class="fa-solid fa-ellipsis"></i></button></div></div>
+    </aside>
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+    <main class="main-area">
+      <header class="topbar">
+        <div class="topbar-left"><button class="icon-btn mobile-menu" data-action="sidebar-open"><i class="fa-solid fa-bars"></i></button><div class="breadcrumb"><span data-i18n="workspace">Sales Workspace</span><i class="fa-solid fa-chevron-left"></i><strong id="pageCrumb" data-i18n="dashboard">Dashboard</strong></div></div>
+        <div class="topbar-actions">
+          <label class="global-search"><i class="fa-solid fa-magnifying-glass"></i><input id="globalSearch" data-i18n-placeholder="searchAnything" placeholder="Search anything..."><kbd>⌘ K</kbd></label>
+          <button class="icon-btn notification-btn" data-action="notifications" aria-label="Notifications"><i class="fa-regular fa-bell"></i><span class="notification-dot"></span></button>
+          <div class="top-user" data-profile-link style="cursor:pointer"><div class="user-avatar">SJ</div><div><strong data-profile-name>Sarah Johnson</strong><small data-profile-role>Administrator</small></div><i class="fa-solid fa-chevron-down"></i></div>
+        </div>
+      </header>
+      <section class="page-content" id="pageContent" aria-live="polite"></section>
+      <footer class="app-footer"><span>© 2026 CRM PRO</span><span data-i18n="footerNote">Built for better customer relationships</span></footer>
+    </main>
+  </div>
+  <div id="modalRoot"></div><div id="toastRoot" class="toast-root"></div>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,2 @@
+export const customerFields=["name","phone","email","company","address","registrationDate","status","source","notes"];
+export const customerConfig={key:"customers",prefix:"C",title:"customers",add:"addCustomer",search:"searchCustomers",fields:customerFields,columns:["name","company","phone","email","status","registrationDate"],statuses:["lead","prospect","active","inactive","vip"]};

@@ -1,0 +1,1 @@
+export const activityConfig={key:"activities",prefix:"A",title:"activities",add:"addActivity",search:"searchActivities",fields:["type","customerId","title","description","date","owner"],columns:["type","title","customerId","date","owner"],statuses:[],types:["call","email","meeting","message","note"]};

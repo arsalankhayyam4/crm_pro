@@ -1,0 +1,1 @@
+export const taskConfig={key:"tasks",prefix:"T",title:"tasks",add:"addTask",search:"searchTasks",fields:["title","description","customerId","assignee","priority","dueDate","status"],columns:["title","customerId","assignee","priority","dueDate","status"],statuses:["todo","inProgress","done"],priorities:["low","medium","high","urgent"]};

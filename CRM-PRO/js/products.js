@@ -1,0 +1,1 @@
+export const productConfig={key:"products",prefix:"P",title:"products",add:"addProduct",search:"searchProducts",fields:["name","sku","price","stock","category","description"],columns:["name","sku","price","stock","category"],statuses:[]};
